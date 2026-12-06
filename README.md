@@ -10,3 +10,8 @@ Apprendre a collaborer avec Git et GitHub.
 -Fusionner les branches
 -Provoquer et resoudre un conflit
 -Publier le depot sur GitHub
+## Technologies
+-Git
+-GitHub
+-Git Bash
+-PowerShell
